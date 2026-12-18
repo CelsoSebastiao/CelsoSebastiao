@@ -1,9 +1,8 @@
-
 <div align="center">
 
-# 👨‍💻 CELSO SEBASTIÃO MONGANE
+# CELSO SEBASTIÃO MONGANE
 
-### Full Stack Developer | Software Engineer
+### Full Stack Developer · Software Engineer
 
 **Turning ideas into digital solutions.**
 
@@ -20,25 +19,24 @@ creativity, engineering and continuous learning.
 
 ---
 
-## 🚀 About Me
+## About Me
 
-Hello! I'm **Celso**, a developer passionate about technology,
+Hello, I am **Celso** — a developer passionate about technology,
 software engineering and digital innovation.
 
-I enjoy transforming ideas into functional applications,
-designing scalable systems and exploring technologies
-that create meaningful impact.
+I transform ideas into functional applications, design scalable systems
+and explore technologies that create meaningful impact.
 
-- 💻 Developing modern web applications.
-- ⚙️ Building backend systems and REST APIs.
-- 🗄️ Working with relational databases.
-- 🐳 Exploring DevOps and infrastructure.
-- 🌍 Interested in technology that solves real problems.
-- 📚 Always learning and improving my engineering skills.
+- Developing modern web applications.
+- Building backend systems and REST APIs.
+- Working with relational databases.
+- Exploring DevOps and infrastructure.
+- Interested in technology that solves real problems.
+- Always learning and improving my engineering skills.
 
 ---
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
 ### Backend Development
 ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -61,7 +59,7 @@ that create meaningful impact.
 
 ---
 
-## 💡 Areas of Interest
+## Areas of Interest
 
 - Software Architecture
 - Artificial Intelligence
@@ -72,7 +70,7 @@ that create meaningful impact.
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
@@ -86,10 +84,10 @@ that create meaningful impact.
 
 ---
 
-## 🎯 My Philosophy
+## My Philosophy
 
 > "Technology is not just about writing code.
-> It's about creating solutions that make a difference."
+> It is about creating solutions that make a difference."
 
 I believe in continuous learning, clean code,
 creative thinking and building things that matter.
@@ -98,7 +96,7 @@ creative thinking and building things that matter.
 
 <div align="center">
 
-### 🤝 Let's Connect
+### Let's Connect
 
 **Open to learning, collaboration and exciting projects.**
 
